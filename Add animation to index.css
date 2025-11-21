@@ -1,0 +1,32 @@
+@keyframes fade-in-up {
+from{opacity:0;transform :translateY (20px);}
+to{opacity:1;transform :translateY (0);}
+}
+.animate-fade-in-up {
+animation :fade-in-up 0.4sease-out ;
+}
+Wrap your app in provider ( main.jsx )
+import{ToastProvider }from"./components/Toast/ToastContext" ;
+ReactDOM .createRoot (document .getElementById ("root")).render(
+<ToastProvider >
+<App/>
+</ToastProvider >
+);
+Usage Example – Replace alert(...)
+import{useToast }from"../components/Toast/ToastContext" ;
+constComponent =()=>{
+const{showToast }=useToast ();
+consthandleAdd =()=>{
+showToast ("Item added to cart!" );
+};
+};
+UI Polishing
+Replaced borders with soft shadows ( shadow-md rounded-2xl ).
+Added better spacing ( p-6, gap-4).
+Improved product cards using hover effects: •
+•
+•
+18
+className ="shadow-md rounded-2xl p-4 transition hover:scale-105
+hover:shadow-xl"
+19
